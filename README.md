@@ -1,5 +1,7 @@
 # Facebook Posts Skills - Automations.app
 
+![Facebook Posts Skills cover](assets/cover.png)
+
 **If these skills help, [give this repository a star ⭐](https://github.com/email-marketing-skills-hub/facebook-posts-skills).**
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
