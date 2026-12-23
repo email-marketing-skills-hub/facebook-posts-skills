@@ -1,0 +1,30 @@
+{
+  "name": "automations-facebook-posts-skills",
+  "displayName": "Facebook Posts Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 organic Facebook Page post Agent Skills for editorial briefs, captions, calendars, link previews, accessible visuals, approval packets, post inventory, insights, format reviews, comment drafts, experiments and weekly reports.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/facebook-posts-skills",
+  "license": "MIT",
+  "keywords": [
+    "facebook",
+    "facebook-posts",
+    "facebook-pages",
+    "organic-social",
+    "social-media-marketing",
+    "content-calendar",
+    "copywriting",
+    "community-management",
+    "content-analytics",
+    "meta-business-suite",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "automations-app"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
